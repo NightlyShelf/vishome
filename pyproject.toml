@@ -1,0 +1,12 @@
+[project]
+name = "vishome"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.30.0",
+    "aiosqlite>=0.22.1",
+    "dotenv>=0.9.9",
+    "influxdb3-python>=0.20.0",
+    "pandas>=3.0.5",
+    "sqlalchemy>=2.0.52",
+]
